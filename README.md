@@ -14,11 +14,11 @@ Este menú de navegación puede utilizarse en cualquier sitio web que requira un
 Puedes clonar el repositorio desde 
 [Aquí]: (https://github.com/JGURNAV/Menu-Navegacion.git)
 
-## ESTRUCTURA DEL PROUECTO
-`menu_navegacion.html`: Estructura HTML del menú.
-`menu_navegacion.css`: Estilos CSS para el formulario.
-`.gitignore`: Archivos y carpetas que GIT debe ignorar.
-`README.md`: Este archivo de documentación.
+## ESTRUCTURA DEL PROYECTO
+- `menu_navegacion.html`: Estructura HTML del menú.
+- `menu_navegacion.css`: Estilos CSS para el formulario.
+- `.gitignore`: Archivos y carpetas que GIT debe ignorar.
+- `README.md`: Este archivo de documentación.
 
 ## CONTACTO
 
